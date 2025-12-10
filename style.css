@@ -1,0 +1,68 @@
+h1, h2, h3, p, li {
+	color: #60353f;}
+
+h1 {
+	font-family: "Zeyada", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 8rem;
+    line-height: 0.8;
+    margin-top: 20px;}
+
+h2, h3 {
+	font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    font-style: normal;}
+
+h2 {
+	text-align: right;
+	color: #c4b6b5;}
+
+h3 {
+	margin-top: 60px;}
+
+p, li {
+	font-family: "Special Elite", system-ui;
+  	font-weight: 400;
+  	font-style: normal;}
+
+p strong {
+	font-size: 1rem;}
+
+img {
+	width: 95%;
+	margin-bottom: 40px;}
+
+.row-overlap {
+	margin-top: -490px;}
+
+.background {
+	background: url("whimsicalbackground.jpg") center/cover no-repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px;}
+
+.paper {
+  	background: #f4ebd6; 
+  	margin: 50px;                         
+  	padding: 50px;
+  	max-width: 1100px;
+  	box-shadow: 0 0 40px rgba(0,0,0,0.2);      
+  	line-height: 1.7;}
+
+.paper-texture {
+  	position: relative;     
+  	background: #fff;
+  	padding: 50px;
+  	overflow: hidden;       
+  	transform: rotate(-1deg);}
+
+.paper-texture::before {
+  	content: "";
+  	position: absolute;
+  	inset: 0; 
+  	background: url("crumpledpaper.jpg");
+  	opacity: 0.25;
+  	pointer-events: none;}
